@@ -8,14 +8,14 @@ This section covers bringing an existing Angular application to OneCX. Pick the 
 
 [#start-from-vanilla]
 == Start from a vanilla app
-Use this branch when the application is not yet a OneCX app. Pick the guide that matches the OneCX UI libraries version you are integrating against.
+Use this branch when the application is not yet a OneCX app. Pick the guide that matches the OneCX platform library version you are integrating against.
 
 * xref:documentation:docs-guides-ui:migration/vanilla-to-onecx-angular.adoc[Migrate a vanilla Angular app to OneCX] — targets Angular 21 and OneCX UI libraries v8 and cross-links into the setup pages rather than restating their steps. Use it when the app can be brought up on Angular 21 directly. To move the app further afterwards, follow the upgrade guides below, starting with Angular 22.
 * xref:documentation:docs-guides-ui:angular/app-to-onecx.adoc[Migrate vanilla Angular apps to OneCX (legacy guide)] — targets Angular 18 and OneCX UI libraries v5. Use it only if the app must be integrated with OneCX while it is still on Angular 18; then follow the upgrade guides below, starting with Angular 19. An app that is already on Angular 19 or later cannot use this guide, because it requires Angular 18 — bring it to Angular 21 first and then use the guide above. The version-specific guides below assume the app is already a OneCX app.
 
 [#upgrade-an-existing-onecx-app]
 == Upgrade an existing OneCX app
-Use this branch when the application is already a OneCX app and needs to be upgraded across OneCX UI libraries versions. Each Angular major version requires a specific major version of the OneCX UI libraries, so upgrade one version at a time and follow the guide for each version you are moving to:
+Use this branch when the application is already a OneCX app and needs to be upgraded across OneCX platform library versions. Each Angular major version requires a specific major version of the OneCX UI libraries, so upgrade one version at a time and follow the guide for each version you are moving to:
 
 [cols="1,1,2"]
 |===
@@ -38,4 +38,4 @@ Use this branch when the application is already a OneCX app and needs to be upgr
 | xref:documentation:onecx-portal-ui-libs:migrations/angular-22/index.adoc[Upgrade to Angular 22]
 |===
 
-NOTE: Angular 23 is not yet supported by OneCX, and OneCX UI libraries v10 is not released. When they are, a guide will be added here and linked from the table above.
+NOTE: Angular 23 is not yet supported by OneCX, and OneCX platform libraries v10 is not released. When they are, a guide will be added here and linked from the table above.
