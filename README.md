@@ -10,3 +10,4 @@ The Antora module `docs-guides-ui` includes a standalone Troubleshooting page se
 - **Shell Compatibility** — package sharing between the shell and the application
 - **Specific Issues** — specific, named errors and rendering problems
 - **TSConfig Paths** — `tsconfig` path-alias errors
+- **Translations** — keys rendering as raw keys, empty labels, and translation files that fail to load
