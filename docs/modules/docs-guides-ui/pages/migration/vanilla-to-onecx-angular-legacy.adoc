@@ -3,7 +3,7 @@
 // Keep the original URL of this guide resolving.
 :page-aliases: angular/app-to-onecx.adoc
 
-WARNING: This is the legacy migration guide, written for Angular 18. To migrate an app to the current OneCX version, use xref:documentation:docs-guides-ui:migration/vanilla-to-onecx-angular.adoc[Migrate a vanilla Angular app to OneCX].
+WARNING: This is the legacy migration guide, written for Angular 18 and the OneCX UI libraries v5. Once the app is a OneCX app, move it to the current version by following the version-specific upgrade guides listed in xref:documentation:docs-guides-ui:migration/index.adoc#upgrade-an-existing-onecx-app[Upgrade an existing OneCX app]. xref:documentation:docs-guides-ui:migration/vanilla-to-onecx-angular.adoc[Migrate a vanilla Angular app to OneCX] applies to apps that are not yet OneCX apps and starts from a fresh Angular project.
 
 The goal of this guide is to provide step by step instructions on how to migrate a vanilla Angular app to a OneCX compatible microfrontend application.
 
@@ -392,4 +392,4 @@ For more information on how OneCX loads microfrontends and utilizes web componen
 
 [#troubleshooting]
 == Troubleshooting
-For the error `TypeError: The 'compilation' argument must be an instance of Compilation` and other common problems, see xref:documentation:docs-guides-ui:troubleshooting/specific-issues.adoc#webpack-compilation[Troubleshooting].
+For the error `TypeError: The 'compilation' argument must be an instance of Compilation` and other common problems, see xref:documentation:docs-guides-ui:troubleshooting/specific-issues.adoc#webpack-compilation[Specific Issues].
