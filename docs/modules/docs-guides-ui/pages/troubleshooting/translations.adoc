@@ -23,7 +23,7 @@ window.onecxTranslations
 ----
 +
 Each key is the URL of a translation file and each value is its content. A `null` value means the file is still loading. If a file of your app or of a library is not listed at all, no translation path points to it (see <<translation-path>>). A listed file is not necessarily part of your app's translations; the app's loader only merges files from its own `TRANSLATION_PATH` entries.
-* Failed files are logged by `@onecx/angular-utils`. These logs are off by default. Enable them by setting `localStorage.debug` in the console to the `@onecx/angular-utils` namespace and reloading the page; xref:documentation:docs-guides-ui:development/browser-logging.adoc[Browser Logging] describes the namespace patterns.
+* Failed files are logged by `@onecx/angular-utils`. These logs are off by default. Enable them by setting `localStorage.debug` in the console to `@onecx/angular-utils*` and reloading the page; xref:documentation:docs-guides-ui:development/browser-logging.adoc[Browser Logging] describes the namespace patterns.
 +
 A message such as `Failed to load translation file: <url>` names the file that could not be loaded. A file that fails to load does not break the other translations: its keys are missing from it, so they fall back to the user's other languages and to the dynamic library translations, and only the raw key is shown when no language resolves them (see xref:documentation:docs-guides-ui:features/multi-language.adoc[Multi-language]).
 
