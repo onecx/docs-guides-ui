@@ -6,6 +6,7 @@
 **** xref:documentation:docs-guides-ui:setup/required/expose-remote-module/module-approach.adoc[Module Approach]
 **** xref:documentation:docs-guides-ui:setup/required/expose-remote-module/component-approach.adoc[Component Approach]
 *** xref:documentation:docs-guides-ui:setup/required/configure-remote-package-sharing.adoc[Configure Remote Package Sharing]
+**** xref:documentation:docs-guides-ui:setup/required/configure-remote-package-sharing/build-utils.adoc[Share Packages with @onecx/build-utils]
 *** xref:documentation:docs-guides-ui:setup/required/configure-authentication.adoc[Configure Authentication]
 *** xref:documentation:docs-guides-ui:setup/required/primeng/primeng.adoc[PrimeNG]
 *** xref:documentation:docs-guides-ui:setup/required/material/material.adoc[Material]
@@ -32,8 +33,8 @@
 *** xref:documentation:docs-guides-ui:ui-additional/configure-tsconfig-paths.adoc[Configure TypeScript Path Aliases (tsconfig paths)]
 
 ** xref:documentation:docs-guides-ui:migration/index.adoc[Migrating an Existing App]
-*** xref:documentation:docs-guides-ui:angular/app-to-onecx.adoc[Migrate vanilla Angular apps to OneCX]
 *** xref:documentation:docs-guides-ui:migration/vanilla-to-onecx-angular.adoc[Migrate a vanilla Angular app to OneCX]
+*** xref:documentation:docs-guides-ui:migration/vanilla-to-onecx-angular-legacy.adoc[Migrate vanilla Angular apps to OneCX (legacy)]
 
 ** xref:documentation:docs-guides-ui:angular/index.adoc[Angular]
 *** xref:documentation:docs-guides-ui:angular/guidelines.adoc[Guidelines]
@@ -64,6 +65,7 @@
 *** xref:documentation:docs-guides-ui:concepts/authentication.adoc[Authentication]
 *** xref:documentation:docs-guides-ui:concepts/style-isolation.adoc[Style Isolation]
 *** xref:documentation:docs-guides-ui:concepts/module-federation.adoc[Module Federation]
+*** xref:documentation:docs-guides-ui:concepts/microfrontends.adoc[Microfrontends]
 *** xref:documentation:docs-guides-ui:concepts/remote-components.adoc[Remote Components]
 **** xref:documentation:docs-guides-ui:concepts/remote-components/angular.adoc[Angular Applications]
 **** xref:documentation:docs-guides-ui:concepts/remote-components/react.adoc[React Applications]
@@ -93,10 +95,12 @@
 ***** xref:documentation:docs-guides-ui:features/permissions/react/checking-permissions-in-code.adoc[Checking Permissions in Code]
 *** PrimeNG
 **** xref:documentation:docs-guides-ui:features/primeng/theming-customization.adoc[Theming Customization]
-*** Development
-**** xref:documentation:docs-guides-ui:features/development/source-maps.adoc[Source Maps]
 
 ** xref:documentation:onecx-portal-ui-libs:contribution-testing/index.adoc[Contribution & Testing]
 *** xref:documentation:onecx-portal-ui-libs:contribution-testing/local-only.adoc[Local-only]
 *** xref:documentation:onecx-portal-ui-libs:contribution-testing/integration.adoc[Integration]
 *** xref:documentation:onecx-portal-ui-libs:contribution-testing/application-only.adoc[Application-only]
+
+** xref:documentation:docs-guides-ui:development/index.adoc[Development]
+*** xref:documentation:docs-guides-ui:development/source-maps.adoc[Source Maps]
+*** xref:documentation:docs-guides-ui:development/browser-logging.adoc[Browser Logging]
